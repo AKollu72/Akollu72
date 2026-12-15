@@ -17,7 +17,9 @@ npx fixel scan ./src   # no config, no API key, 10 seconds
 ### Elsewhere
 
 - Contributions: LangSmith, DeepEval
-- Writing: [dev.to/amruthakollu](https://dev.to/) — AI verification, design-system enforcement, production stories
+- Writing: [dev.to/amruthakollu](https://dev.to/akollu72) — AI verification, design-system enforcement, production stories
 - Stack: TypeScript · React/Next.js · Node · Electron · Auth0/OAuth · PostgreSQL/GraphQL · AWS · Claude API · MCP
+- Talk: "Stop paying AI to guess: cutting the correction loop in design-to-code" (Nov 2026) (https://luma.com/kr63pqbs)
+- Agent UI: Errand PR #12, keeps an agent's tool trace visible after runs (https://github.com/runta-dev/errand/pull/12)
 
 📫 kolluamrutha@gmail.com · [LinkedIn](https://www.linkedin.com/in/amrutha-kollu/)
